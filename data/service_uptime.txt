@@ -1,0 +1,7 @@
+Service Uptime Policy
+
+Target service uptime is 99.9%.
+
+Scheduled maintenance windows are announced in advance.
+
+Unexpected outages are investigated immediately and status updates are published through the status page.

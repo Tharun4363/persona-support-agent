@@ -1,0 +1,26 @@
+API Authentication Guide
+
+All API requests require a valid Bearer Token.
+
+Example Header:
+
+Authorization: Bearer YOUR_ACCESS_TOKEN
+
+Common Authentication Errors:
+
+401 Unauthorized:
+
+* Invalid token
+* Expired token
+* Missing authorization header
+
+403 Forbidden:
+
+* Insufficient permissions
+
+Troubleshooting:
+
+1. Verify token validity.
+2. Regenerate API credentials.
+3. Ensure Authorization header is included.
+4. Confirm user permissions.

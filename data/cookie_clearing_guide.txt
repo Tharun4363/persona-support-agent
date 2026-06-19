@@ -1,0 +1,14 @@
+Cookie Clearing Guide
+
+If pages fail to load correctly, clearing browser cookies may resolve the issue.
+
+Steps:
+
+1. Open browser settings.
+2. Navigate to Privacy and Security.
+3. Select Clear Browsing Data.
+4. Choose Cookies and Cached Files.
+5. Confirm deletion.
+6. Restart browser and sign in again.
+
+Clearing cookies will sign users out of active sessions.

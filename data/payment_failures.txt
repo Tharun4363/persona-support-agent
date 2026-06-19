@@ -1,0 +1,14 @@
+Payment Failure Guide
+
+Common reasons:
+
+* Expired card
+* Insufficient balance
+* Bank authorization failure
+
+Recommended Actions:
+
+1. Verify card details.
+2. Contact bank.
+3. Retry payment.
+4. Use an alternate payment method.

@@ -1,0 +1,15 @@
+Billing Policy
+
+Customers are billed monthly based on their selected subscription plan.
+
+Invoices are generated automatically on the first day of each billing cycle.
+
+Duplicate charges should be reported immediately to the billing team.
+
+Refund requests are reviewed within 5 business days.
+
+Billing disputes require manual review by a human support representative.
+
+Customers can download invoices from the billing dashboard.
+
+Failed payments may result in temporary account restrictions until payment is completed.

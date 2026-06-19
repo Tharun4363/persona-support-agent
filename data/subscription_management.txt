@@ -1,0 +1,7 @@
+Subscription Management
+
+Customers can upgrade or downgrade plans through the subscription dashboard.
+
+Changes take effect at the start of the next billing cycle.
+
+Canceled subscriptions remain active until the current billing period ends.

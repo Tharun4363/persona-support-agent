@@ -1,0 +1,20 @@
+Database Integration Guide
+
+Supported databases:
+
+* PostgreSQL
+* MySQL
+* SQL Server
+
+Common Errors:
+
+* Invalid credentials
+* Network restrictions
+* Connection timeout
+
+Troubleshooting:
+
+1. Verify host and port.
+2. Check firewall rules.
+3. Confirm database user permissions.
+4. Review application logs.
